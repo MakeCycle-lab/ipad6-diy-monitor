@@ -16,7 +16,7 @@ The iPad 6 touch panel uses more pins than the GT9110 supports, so no touch adap
 You can visit the [iPad Air 1 / iPad 5 repository](https://github.com/MakeCycle-lab/ipad-air1-ipad5-diy-touchscreen-monitor) and use the Air 1 build files directly — LCD adapter, enclosure, accessories, touch adapter and touch controller. Two build options are described below:
 
 1. **Display only** — use the Air 1 enclosure, accessories and LCD adapter. Keep the iPad 6 touch panel as a decorative cover glass (no touch function). No touch adapter and no touch controller needed.
-2. **With touch** — use the Air 1 enclosure, accessories and LCD adapter. Discard the iPad 6 touch panel; use the Air 1 touch panel, the Air 1 touch adapter and the CH554 touch controller instead.
+2. **With touch** — use the Air 1 enclosure, accessories and LCD adapter. Discard the iPad 6 touch panel; use the Air 1 touch panel, the Air 1 touch adapter and the touch controller instead.
 
 > **ℹ️ Whether a panel lights up depends on the source ↔ panel handshake.**
 > eDP *is* DisplayPort. Whether a source can drive a panel depends on link negotiation — specifically whether the source accepts the panel's **EDID** (including EDID forwarded through a converter chip). The adapters exist because iPads use a non-standard panel connector: they solve the connector problem, not source compatibility.
