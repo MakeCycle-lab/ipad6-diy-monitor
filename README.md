@@ -20,12 +20,5 @@ Both options reuse Air 1 parts:
 1. **Display only** — use the Air 1 enclosure, accessories and LCD adapter. Keep the iPad 6 touch panel as a decorative cover glass (no touch function). No touch adapter and no touch controller needed.
 2. **With touch** — use the Air 1 enclosure, accessories and LCD adapter. Discard the iPad 6 touch panel; use the Air 1 touch panel, the Air 1 touch adapter and the CH554 touch controller instead.
 
-## Parts in other repositories
-
-- LCD adapter, enclosure and accessories: [ipad-air1-ipad5-diy-touchscreen-monitor](https://github.com/MakeCycle-lab/ipad-air1-ipad5-diy-touchscreen-monitor)
-- Touch adapter (option 2): the same Air 1 repository above
-- Touch controller (option 2): [touch-controllers](https://github.com/MakeCycle-lab/touch-controllers) — CH554
-- Mainboards: see the [eDP Monitor DIY map](https://github.com/MakeCycle-lab/edp-monitor-diy) for the available boards.
-
 > **ℹ️ Whether a panel lights up depends on the source ↔ panel handshake.**
 > eDP *is* DisplayPort. Whether a source can drive a panel depends on link negotiation — specifically whether the source accepts the panel's **EDID** (including EDID forwarded through a converter chip). The adapters exist because iPads use a non-standard panel connector: they solve the connector problem, not source compatibility.
