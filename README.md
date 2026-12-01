@@ -11,11 +11,9 @@ The iPad 6 (A1893) LCD is treated as the same as the iPad Air 1 (A1474): same ou
 
 The iPad 6 touch panel uses more pins than the GT9110 supports, so no touch adapter was designed for it. Its outline matches the Air 1 panel, but the FPC is different.
 
-For more information, see the [iPad Air 1 / iPad 5 repository](https://github.com/MakeCycle-lab/ipad-air1-ipad5-diy-touchscreen-monitor), which contains the shared LCD adapter, enclosure and accessories.
-
 ## Build options
 
-Both options reuse Air 1 parts:
+You can visit the [iPad Air 1 / iPad 5 repository](https://github.com/MakeCycle-lab/ipad-air1-ipad5-diy-touchscreen-monitor) and use the Air 1 build files directly — LCD adapter, enclosure, accessories, touch adapter and touch controller. Two build options are described below:
 
 1. **Display only** — use the Air 1 enclosure, accessories and LCD adapter. Keep the iPad 6 touch panel as a decorative cover glass (no touch function). No touch adapter and no touch controller needed.
 2. **With touch** — use the Air 1 enclosure, accessories and LCD adapter. Discard the iPad 6 touch panel; use the Air 1 touch panel, the Air 1 touch adapter and the CH554 touch controller instead.
